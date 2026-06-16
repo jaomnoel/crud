@@ -1,0 +1,165 @@
+/* Importa as mesmas fontes para manter consistência visual entre as páginas */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=IM+Fell+English:ital@0;1&display=swap');
+
+/* Remove margens e espaçamentos padrão do navegador em todos os elementos */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cor de fundo simples da página */
+body {
+  background-color: #3d2c0a;
+}
+
+/* Container principal: flex-direction column empilha os elementos de cima para baixo */
+/* align-items: center centraliza tudo horizontalmente */
+/* padding: 40px 24px = espaço interno (40px em cima/baixo, 24px nas laterais) */
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 24px;
+  background: linear-gradient(to bottom, #e8d5a0, #a07830, #3d2c0a);
+}
+
+/* Título principal da página */
+.wrap h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  color: #3b2000;
+  text-align: center;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Linha decorativa abaixo do título */
+/* max-width: 300px = a linha não fica muito larga */
+/* margin: 0 auto = centraliza a linha na página */
+.divider {
+  width: 100%;
+  max-width: 300px;
+  border: none;
+  border-top: 1px solid rgba(120, 80, 10, 0.4);
+  margin: 0 auto 20px;
+}
+
+/* Link para a página de cadastro */
+.top-link {
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: #3b2000;
+  text-decoration: none;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+.top-link:hover {
+  text-decoration: underline;
+}
+
+/* Caixa que envolve a tabela, com visual de pergaminho */
+/* overflow: hidden = impede que conteúdo vaze fora das bordas arredondadas */
+.card-table-container {
+  background-color: #f5e6b0;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 1100px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+  border: 1px solid #c8a030;
+  overflow: hidden;
+}
+
+/* overflow-x: auto = permite rolar a tabela para o lado em telas pequenas */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* A tabela ocupa toda a largura disponível */
+/* border-collapse: collapse = remove o espaço duplo entre bordas das células */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Fundo escuro no cabeçalho da tabela */
+thead {
+  background-color: #7a4e10;
+}
+
+/* Células do cabeçalho */
+thead th {
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  color: #fff5d0;
+  padding: 14px 12px;
+  text-align: left;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Linha separadora entre cada registro da tabela */
+tbody tr {
+  border-bottom: 1px solid rgba(120, 80, 10, 0.2);
+}
+
+/* Remove a linha separadora do último registro */
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Fundo diferente ao passar o mouse em cima de uma linha */
+tbody tr:hover {
+  background-color: rgba(255, 248, 210, 0.6);
+}
+
+/* Células de dados da tabela */
+tbody td {
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 15px;
+  color: #3b2000;
+  padding: 12px 12px;
+}
+
+/* Links de ação (Editar / Excluir) dentro da última coluna */
+tbody td a {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: bold;
+  color: #8a5a10;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+tbody td a:hover {
+  color: #3b2000;
+  text-decoration: underline;
+}
+
+/* Link de excluir em vermelho para chamar atenção */
+tbody td a.btn-delete {
+  color: #a02010;
+}
+
+tbody td a.btn-delete:hover {
+  color: #600000;
+}
+
+/* Mensagem exibida quando não há registros no banco de dados */
+p.empty-msg {
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 16px;
+  color: #5a3200;
+  background-color: rgba(255, 250, 220, 0.9);
+  border: 1px solid #c8a030;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 400px;
+  text-align: center;
+  margin-top: 20px;
+}

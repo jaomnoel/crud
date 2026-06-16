@@ -1,0 +1,164 @@
+/* Importa fontes do Google: Cinzel (títulos medievais) e IM Fell English (texto de livro antigo) */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=IM+Fell+English:ital@0;1&display=swap');
+
+/* Remove margens e espaçamentos padrão do navegador em todos os elementos */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cor de fundo simples da página inteira */
+body {
+  background-color: #3d2c0a;
+}
+
+/* Container principal: ocupa a tela toda e centraliza o conteúdo */
+/* min-height: 100vh = pelo menos 100% da altura da tela */
+/* display: flex + align-items + justify-content = centraliza vertical e horizontal */
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: linear-gradient(to bottom, #e8d5a0, #a07830, #3d2c0a);
+}
+
+/* Link no topo que leva para consulta.php */
+.top-link {
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: #3b2000;
+  text-decoration: none;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Sublinha o link ao passar o mouse */
+.top-link:hover {
+  text-decoration: underline;
+}
+
+/* Caixa do formulário: fundo amarelado estilo pergaminho */
+/* max-width: 400px = não fica muito largo em telas grandes */
+/* border-radius: arredonda os cantos */
+/* box-shadow: sombra embaixo do card para dar profundidade */
+.card {
+  background-color: #f5e6b0;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px 28px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+  border: 1px solid #c8a030;
+}
+
+/* Título dentro do card */
+.card h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  color: #3b2000;
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+/* Linha horizontal decorativa entre o título e o formulário */
+/* border: none remove a borda padrão do hr */
+/* border-top cria apenas a linha de cima */
+.divider {
+  border: none;
+  border-top: 1px solid rgba(120, 80, 10, 0.4);
+  margin: 0 0 20px;
+}
+
+/* Mensagem de sucesso ou erro exibida após o formulário ser enviado */
+.feedback-msg {
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 13px;
+  color: #5a3200;
+  background-color: rgba(255, 250, 220, 0.9);
+  border: 1px solid #c8a030;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Texto do rótulo acima de cada campo (ex: "Nome da Magia:") */
+.label {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: bold;
+  color: #5a3200;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+/* Estilo base dos campos: input, textarea e select */
+/* width: 100% = ocupa toda a largura do card */
+/* outline: none = remove a borda azul padrão do navegador ao clicar */
+.field {
+  width: 100%;
+  background-color: rgba(255, 250, 225, 0.8);
+  border: 1px solid rgba(150, 100, 20, 0.4);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 14px;
+  color: #3b2000;
+  margin-bottom: 14px;
+  outline: none;
+}
+
+/* Quando o usuário clica no campo, a borda fica mais escura */
+.field:focus {
+  border-color: rgba(150, 100, 20, 0.8);
+  background-color: #fffbe8;
+}
+
+/* Texto cinza dentro do campo antes de o usuário digitar */
+.field::placeholder {
+  color: rgba(100, 65, 15, 0.4);
+  font-style: italic;
+}
+
+/* Textarea pode ser redimensionado só verticalmente */
+textarea.field {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Botão de enviar o formulário */
+/* cursor: pointer = mostra a mãozinha ao passar o mouse */
+/* text-transform: uppercase = deixa o texto em maiúsculas */
+.btn {
+  width: 100%;
+  padding: 11px;
+  background-color: #8a5a10;
+  border: none;
+  border-radius: 8px;
+  color: #fff5d0;
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+/* Cor do botão muda levemente ao passar o mouse */
+.btn:hover {
+  background-color: #a06820;
+}
+
+/* Para telas pequenas (celular): reduz o padding interno do card */
+@media (max-width: 480px) {
+  .card {
+    padding: 24px 16px;
+  }
+}
